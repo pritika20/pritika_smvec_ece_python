@@ -1,0 +1,11 @@
+a=int(input("Enter the number a:"))
+b=int(input("Enter the number b:"))
+bin(a)
+bin(b)
+print("Bitwise and:",a&b)
+print("Bitwise or:",a|b)
+print("Xor:",a^b)
+print("Bitwise not:",~a)
+print("Right shift:",a>>2)
+print("Left shift:",a<<2)
+
